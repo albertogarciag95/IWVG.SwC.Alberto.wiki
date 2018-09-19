@@ -50,7 +50,7 @@ Ambos métodos retornarán la fracción resultante.
 Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
 
 
-### Importante:
+## Importante:
 
 * Calidad y claridad en el código.
 * Pruebas unitarias que cubran todos los posibles casos de las nuevas funcionalidades.
