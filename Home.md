@@ -54,6 +54,7 @@ Además el programador deberá tener en cuenta los siguientes aspectos:
 Incluir métodos `isHigher` y `isLower`**, que recibirán dos fracciones y las compararán.
 * `isHigher` devolverá true si la primera fracción es **mayor** que la segunda, y false si se da cualquier otro caso.
 * `isLower` devolverá true si la primera fracción es **menor** que la segunda, y false si se da cualquier otro caso.
+
 Además el programador deberá tener en cuenta los siguientes aspectos:
 
 * Calidad y claridad en el código.
