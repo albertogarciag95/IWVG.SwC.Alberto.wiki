@@ -8,28 +8,28 @@ En esta práctica pondremos a prueba nuestra capacidad para colaborar en proyect
 
 **Ampliación de la clase `Point`.
 Poder modificar las coordenadas**: por separado, y también ambas al mismo tiempo.
-Además, el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#Importante)
+Además, el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
 
 
 ### Issue 2:
 
 **Ampliación de la clase `User`.
 Presentar el nombre en mayúsculas**: para un usuario, poder pasar su nombre completo (nombre y apellidos) a mayúsculas.
-Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#Importante)
+Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
 
 
 ### Issue 3:
 
 **Ampliación de la clase `DecimalCollection`.
 Añadir el método `media`**: Calculará la media aritmética de los elementos de la colección.
-Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#Importante)
+Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
 
 
 ### Issue 4:
 
 **Ampliación de la clase `Fraction`.
 Incluir métodos `isPropia`, `isImpropia`**: Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias el resto.
-Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#Importante)
+Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
 
 
 ### Issue 5:
@@ -39,7 +39,7 @@ Incluir métodos `isHigher` y `isLower`**, que recibirán dos fracciones y las c
 * `isHigher` devolverá true si la primera fracción es **mayor** que la segunda, y false si se da cualquier otro caso.
 * `isLower` devolverá true si la primera fracción es **menor** que la segunda, y false si se da cualquier otro caso.
 
-Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#Importante)
+Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
 
 
 ### Issue 6:
@@ -47,7 +47,7 @@ Además el programador deberá tener en cuenta [los siguientes aspectos:](https:
 **Ampliación de la clase `Fraction`:
 Incluir métodos `multiply` y `divide`**, que recibirán dos fracciones y harán dichas operaciones.
 Ambos métodos retornarán la fracción resultante.
-Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#Importante)
+Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
 
 
 ### Importante:
