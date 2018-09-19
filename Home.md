@@ -1,6 +1,6 @@
 # Práctica de Software Colaborativo
 
-En esta práctica pondremos a prueba nuestra capacidad para colaborar en proyectos de software, tanto desde el punto de vista del arquitecto, como del equipo de programadores. A continuación se especifican las mejoras que se llevarán a cabo, y al final de la wiki, una serie de puntos que el programador deberá seguir para ejecutar su tarea correctamente.
+En esta práctica pondremos a prueba nuestra capacidad para colaborar en proyectos de software, tanto desde el punto de vista del arquitecto, como del equipo de programadores. A continuación se especifican las mejoras que se llevarán a cabo, y al final de cada una, una serie de puntos que el programador deberá seguir para ejecutar su tarea correctamente.
 
 ## Descripción de las tareas a realizar:
 
