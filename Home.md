@@ -52,8 +52,8 @@ Además el programador deberá tener en cuenta [los siguientes aspectos:](https:
 
 ## Importante:
 
-* Calidad y claridad en el código.
-* Pruebas unitarias que cubran todos los posibles casos de las nuevas funcionalidades.
-* Merge con la rama develop.
-* Asegurar en cualquier caso el correcto despliegue en Travis CI.
+* **Calidad y claridad en el código**.
+* **Pruebas unitarias que cubran todos los posibles casos de las nuevas funcionalidades**.
+* **Merge con la rama develop**.
+* **Asegurar en cualquier caso el correcto despliegue en Travis CI**.
 
