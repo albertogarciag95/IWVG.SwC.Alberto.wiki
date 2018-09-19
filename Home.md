@@ -43,3 +43,4 @@ Incluir métodos `multiply` y `divide`**, que recibirán dos fracciones y harán
 Ambos métodos retornarán la fracción resultante.
 Además el programador deberá tener en cuenta los siguientes aspectos:
 
+# [[Issue 1:]]
