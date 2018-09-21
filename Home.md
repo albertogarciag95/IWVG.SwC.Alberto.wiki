@@ -7,7 +7,7 @@ En esta práctica pondremos a prueba nuestra capacidad para colaborar en proyect
 ### Issue #1:
 
 **Ampliación de la clase `Point`.
-Poder modificar las coordenadas**: Crear un método `setX()` y `setY()`, mas otro método `setPoint()`, que modifique ambas coordenadas.
+Poder modificar las coordenadas**: Para ello crear métodos `setX()` y `setY()`
 
 Además, el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
 
@@ -16,8 +16,8 @@ Además, el programador deberá tener en cuenta [los siguientes aspectos:](https
 ### Issue #2:
 
 **Ampliación de la clase `User`.
-Presentar el nombre en mayúsculas**: para un usuario, poder pasar su nombre completo (nombre y apellidos) a mayúsculas.
-Para ello implementar el método userNameToUpperCase().
+Presentar el nombre en mayúsculas**: para un usuario, poder pasar su nombre (nombre y apellidos) a mayúsculas.
+Para ello implementar el método fullNameToUpperCase().
 
 Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
 
@@ -67,7 +67,7 @@ Además el programador deberá tener en cuenta [los siguientes aspectos:](https:
 ## Importante:
 
 * **Calidad y claridad en el código**.
-* **Pruebas unitarias que cubran toda la lógica las nuevas funcionalidades**.
+* **Pruebas unitarias que cubran toda la lógica de las nuevas funcionalidades**.
 * **Merge con la rama develop**.
 * **Asegurar en cualquier caso el correcto despliegue en Travis CI**.
 
