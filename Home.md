@@ -12,6 +12,7 @@ Poder modificar las coordenadas**: Crear un método `setX()` y `setY()`, mas otr
 Además, el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
 
 
+
 ### Issue #2:
 
 **Ampliación de la clase `User`.
@@ -21,12 +22,14 @@ Para ello implementar el método userNameToUpperCase().
 Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
 
 
+
 ### Issue #3:
 
 **Ampliación de la clase `DecimalCollection`.
 Añadir el método `media()`**: Calculará y devolverá la media aritmética de los elementos de la colección.
 
 Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
+
 
 
 ### Issue #4:
@@ -39,6 +42,7 @@ Incluir métodos `isPropia()`, `isImpropia()`**: Las fracciones propias son aque
 Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
 
 
+
 ### Issue #5:
 
 **Ampliación de la clase `Fraction`:
@@ -47,6 +51,7 @@ Comparar fracciones**. Para cada fracción se podrán calcular las operaciones `
 * `isLowerThan()` devolverá `true` si la fracción dada es **menor** que la que recibimos como parámetro, y `false` si se da cualquier otro caso.
 
 Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
+
 
 
 ### Issue #6:
