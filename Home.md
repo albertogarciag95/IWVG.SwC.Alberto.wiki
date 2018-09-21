@@ -17,7 +17,7 @@ Además, el programador deberá tener en cuenta [los siguientes aspectos:](https
 
 **Ampliación de la clase `User`.
 Presentar el nombre en mayúsculas**: para un usuario, poder pasar su nombre completo (nombre y apellidos) a mayúsculas.
-Para ello implementar el método fullNameToUpperCase().
+Para ello implementar el método `fullNameToUpperCase()`.
 
 Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
 
