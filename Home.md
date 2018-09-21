@@ -4,39 +4,42 @@ En esta práctica pondremos a prueba nuestra capacidad para colaborar en proyect
 
 ## Descripción de las tareas a realizar:
 
-### Issue 1:
+### Issue #1:
 
 **Ampliación de la clase `Point`.
-Poder modificar las coordenadas**: por separado, y también ambas al mismo tiempo.
-Esto es, crear un método `setX()` y `setY()`, mas otro método `setPoint()`
+Poder modificar las coordenadas**: Crear un método `setX()` y `setY()`, mas otro método `setPoint()`.
+
 Además, el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
 
 
-### Issue 2:
+### Issue #2:
 
 **Ampliación de la clase `User`.
 Presentar el nombre en mayúsculas**: para un usuario, poder pasar su nombre completo (nombre y apellidos) a mayúsculas.
-Para ello implementar el método userNameToUpperCase()
+Para ello implementar el método userNameToUpperCase().
+
 Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
 
 
-### Issue 3:
+### Issue #3:
 
 **Ampliación de la clase `DecimalCollection`.
 Añadir el método `media()`**: Calculará y devolverá la media aritmética de los elementos de la colección.
+
 Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
 
 
-### Issue 4:
+### Issue #4:
 
 **Ampliación de la clase `Fraction`.
 Incluir métodos `isPropia()`, `isImpropia()`**: Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias el resto. Ambos métodos:
 * Devolverán `true` si la fracción es propia o impropia, respectivamente.
 * Devolverán `false` si la fracción no es propia ni impropia, respectivamente.
+
 Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
 
 
-### Issue 5:
+### Issue #5:
 
 **Ampliación de la clase `Fraction`:
 Comparar fracciones**. Para cada fracción se podrán calcular las operaciones `isHigherThan()` y `isLowerThan()`. Ambas recibirán otra fracción como parámetro:
@@ -46,11 +49,11 @@ Comparar fracciones**. Para cada fracción se podrán calcular las operaciones `
 Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
 
 
-### Issue 6:
+### Issue #6:
 
 **Ampliación de la clase `Fraction`:
-Incluir métodos `multiply()` y `divide()`**, que recibirán dos fracciones y harán dichas operaciones, devolviendo el resultado.
-Ambos métodos retornarán la fracción resultante.
+Incluir métodos `multiply()` y `divide()`**, que recibirán dos fracciones y harán dichas operaciones, devolviendo el resultado. Ambos métodos retornarán la fracción resultante.
+
 Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
 
 
@@ -60,4 +63,6 @@ Además el programador deberá tener en cuenta [los siguientes aspectos:](https:
 * **Pruebas unitarias que cubran toda la lógica las nuevas funcionalidades**.
 * **Merge con la rama develop**.
 * **Asegurar en cualquier caso el correcto despliegue en Travis CI**.
+
+Y por supuesto, para cualquier duda que tengáis no dudéis en comunicaros conmigo a través de los tickets. ¡Buena suerte!
 
