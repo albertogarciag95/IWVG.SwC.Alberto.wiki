@@ -7,7 +7,7 @@ En esta práctica pondremos a prueba nuestra capacidad para colaborar en proyect
 ### Issue #1:
 
 **Ampliación de la clase `Point`.
-Poder modificar las coordenadas**: Crear un método `setX()` y `setY()`, mas otro método `setPoint()`.
+Poder modificar las coordenadas**: Crear un método `setX()` y `setY()`, mas otro método `setPoint()`, que modifique ambas coordenadas.
 
 Además, el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
 
@@ -57,7 +57,9 @@ Además el programador deberá tener en cuenta [los siguientes aspectos:](https:
 ### Issue #6:
 
 **Ampliación de la clase `Fraction`:
-Incluir métodos `multiply()` y `divide()`**, que recibirán dos fracciones y harán dichas operaciones, devolviendo el resultado. Ambos métodos retornarán la fracción resultante.
+Incluir métodos `multiply()` y `divide()`**, que recibirán dos fracciones y harán dichas operaciones, devolviendo el resultado. Ambos métodos retornarán la fracción resultante. No olvidemos lo siguiente:
+* Para dividir fracciones basta con calcular **el producto cruzado** de las mismas. El numerador resultante será = `numeradorF1 * denominadorF2`. El denominador resultante será = `denominadorF1 * numeradorF2`.
+* Para multiplicar fracciones basta con multiplicar numeradores y denominadores de forma lineal.
 
 Además el programador deberá tener en cuenta [los siguientes aspectos:](https://github.com/albertogarciag95/IWVG.SwC.Alberto/wiki#importante)
 
